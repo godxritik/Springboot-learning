@@ -1,5 +1,7 @@
 package dev.godxritik.crudOperations.dto;
 
+import lombok.Data;
+
 import java.time.LocalDateTime;
 
 public class ExceptionResponseDto {
